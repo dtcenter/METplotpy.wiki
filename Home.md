@@ -1,4 +1,4 @@
-# Limitations of Matplotlib with respect to providing support for customizing plots generated in METviewer, with underlying R-scripting of plots
+##  Limitations of Matplotlib with respect to providing support for customizing plots generated in METviewer, with underlying R-scripting of plots
 
 * x-tick and y-tick positioning cannot be specified by x- and y-coordinates
 
