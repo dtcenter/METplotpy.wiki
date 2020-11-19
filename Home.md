@@ -8,8 +8,8 @@
 
 ##  Limitations of Plotly with respect to providing support for customizing plots generated in METviewer, with underlying R-scripting of plots
 
-* Axis Margin Line parameters 
-* x-axis limits :x1_lim_min, x1_lim_max
+* Axis Margin Line parameters: mgp_title, mgp_labels, mgp_line
+* x-axis limits: x1_lim_min, x1_lim_max
 * axis values formatting - Perpendicular offset, Frequency, Horizontal align
 
 ## Limitations of Plotly with respect to providing support for the Line plot specific functionalities
