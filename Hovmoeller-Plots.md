@@ -6,7 +6,7 @@ over some domain.
 The current METplotpy Hovmoeller class supports
 only time along the vertical axis
 and longitude along the horizontal axis.
-This can be generalized in future releases,
+This can be generalized in future releases
 to allow, for instance,
 time on the horizontal and latitude on the vertical.
 The examples are based on tropical diagnostics applications,
@@ -23,7 +23,7 @@ class Hovmoeller(MetPlot)
 The MetPlot super-class defines various
 utility methods for setting up the plot layout
 from default or user-defined configuration parameters. 
-These parameters, as well as data files and data variables,
+These parameters, as well as data variables and ranges,
 are set in the YAML configuration file.
 This is done in part to enable compatibility
 with METviewer,
@@ -31,12 +31,12 @@ as user selected layout options within the viewer
 are handled at the MetPlot level.
 The Hovmoeller plot type has not yet been
 integrated or tested within METviewer.
-A seperate task may be defined for this in a future METviewer release.
+A separate task may be defined for this in a future METviewer release.
 All sub-classes of MetPlot define,
 in addition to an `__init__` method,
 a `create_figure` method.
 The `create_figure` method implemented
-is the Hovmoeller subclass invokes the `plotly.graph_objects.Contour` method
+is the Hovmoeller sub-lass invokes the `plotly.graph_objects.Contour` method
 followed by `plotly.graph_objects.Figure.update_layout`.
 The data averaging is done by the helper method `Hovmoeller.lat_avg`,
 called upon object instantiation.
@@ -69,3 +69,8 @@ contour_max: 1.6
 contour_del: 0.2
 colorscale: 'BuPu'
 ```
+METplotpy does not support automatic unit conversion,
+so the user must supply `var_units`,
+the units in which to plot the variable,
+and a conversion factor `unit_conversion`
+used to convert from data file units to plotting units.
