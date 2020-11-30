@@ -16,9 +16,9 @@ set in the default configuration.
 As all METplotpy plot types, the Hovmoeller class is a sub-class of MetPlot.
 ```python
 class Hovmoeller(MetPlot)
-     def __init__(self, parameters, time, lon, data)
-     def create_figure(self)
-     def lat_avg(self, data, lat_min, lat_max)
+    def __init__(self, parameters, time, lon, data)
+    def create_figure(self)
+    def lat_avg(self, data, lat_min, lat_max)
 ```
 The MetPlot super-class defines various
 utility methods for setting up the plot layout
@@ -35,6 +35,12 @@ A seperate task may be defined for this in a future METviewer release.
 All sub-classes of MetPlot define,
 in addition to an `__init__` method,
 a `create_figure` method.
+The `create_figure` method implemented
+is the Hovmoeller subclass invokes the `plotly.graph_objects.Contour` method
+followed by `plotly.graph_objects.Figure.update_layout`.
+The data averaging is done by the helper method `Hovmoeller.lat_avg`,
+called upon object instantiation.
+There are several other minor helper methods involved in plot formatting. 
 
 The default config file is `plots/config/hovmoeller_defaults.yaml`.
 ```yaml
