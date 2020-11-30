@@ -10,8 +10,8 @@ This can be generalized in future releases
 to allow, for instance,
 time on the horizontal and latitude on the vertical.
 The examples are based on tropical diagnostics applications,
-so a meridional average of precipitation from 5 S to 5 N may has been
-set in the default configuration.
+so a meridional average of precipitation from 5 S to 5 N has been
+setup in the default configuration.
 
 As all METplotpy plot types, the Hovmoeller class is a sub-class of MetPlot.
 ```python
@@ -36,7 +36,7 @@ All sub-classes of MetPlot define,
 in addition to an `__init__` method,
 a `create_figure` method.
 The `create_figure` method implemented
-is the Hovmoeller sub-lass invokes the `plotly.graph_objects.Contour` method
+in the Hovmoeller sub-class invokes the `plotly.graph_objects.Contour` method
 followed by `plotly.graph_objects.Figure.update_layout`.
 The data averaging is done by the helper method `Hovmoeller.lat_avg`,
 called upon object instantiation.
