@@ -1,14 +1,40 @@
 # Hovmoeller Plots
+A Hovmoeller plot is a 2D contour plot with time along one axis
+and a spatial dimension along the other axis.
+Typically the spatial dimension not shown has been averaged
+over some domain.
+The current METplotpy Hovmoeller class supports
+only time along the vertical axis
+and longitude along the horizontal axis.
+This can be generalized in future releases,
+to allow, for instance,
+time on the horizontal and latitude on the vertical.
+The examples are based on tropical diagnostics applications,
+so a meridional average of precipitation from 5 S to 5 N may has been
+set in the default configuration.
 
-As all METplotpy plot types, the Hovmoeller class is a subclass of MetPlot.
+As all METplotpy plot types, the Hovmoeller class is a sub-class of MetPlot.
 ```python
 class Hovmoeller(MetPlot)
+     def __init__(self, parameters, time, lon, data)
+     def create_figure(self)
+     def lat_avg(self, data, lat_min, lat_max)
 ```
 The MetPlot super-class defines various
 utility methods for setting up the plot layout
 from default or user-defined configuration parameters. 
 These parameters, as well as data files and data variables,
 are set in the YAML configuration file.
+This is done in part to enable compatibility
+with METviewer,
+as user selected layout options within the viewer
+are handled at the MetPlot level.
+The Hovmoeller plot type has not yet been
+integrated or tested within METviewer.
+A seperate task may be defined for this in a future METviewer release.
+All sub-classes of MetPlot define,
+in addition to an `__init__` method,
+a `create_figure` method.
 
 The default config file is `plots/config/hovmoeller_defaults.yaml`.
 ```yaml
