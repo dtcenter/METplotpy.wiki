@@ -91,3 +91,6 @@ optional arguments:
   --logfile LOGFILE  log file (default stdout)
   --debug            set logging level to debug
 ```
+The `--input` is the name of the input NetCDF data file,
+which is located in the `--datadir` directory.
+The `--debug` flag will set the python logging level to DEBUG.
