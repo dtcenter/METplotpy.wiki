@@ -91,8 +91,8 @@ optional arguments:
   --logfile LOGFILE  log file (default stdout)
   --debug            set logging level to debug
 ```
-The `--input` is the name of the input NetCDF data file
-relative to the `--datadir` directory.
-A user defined YAML configuration can be specified with `--config`.
+The `--input` option specifies the name of the input NetCDF data file
+relative to the directory set with the `--datadir` option.
+A user-defined YAML configuration can be specified with `--config`.
 Any parameters defined there will clobber those in the default config file.
 The `--debug` flag will set the python logging level to DEBUG.
