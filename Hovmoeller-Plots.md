@@ -32,6 +32,7 @@ are handled at the MetPlot level.
 The Hovmoeller plot type has not yet been
 integrated or tested within METviewer.
 A separate task may be defined for this in a future METviewer release.
+
 All sub-classes of MetPlot define,
 in addition to an `__init__` method,
 a `create_figure` method.
@@ -74,3 +75,19 @@ so the user must supply `var_units`,
 the units in which to plot the variable,
 and a conversion factor `unit_conversion`
 used to convert from data file units to plotting units.
+
+The Hovmoeller class comes with a `__main__` block for direct scripting use.
+This section follows the emerging METcalcpy conventions
+for setting up logging with the `--logfile` and `--debug` command line options.
+```
+usage: hovmoeller.py [-h] [--config CONFIG] [--datadir DATADIR] --input INPUT
+                     [--logfile LOGFILE] [--debug]
+
+optional arguments:
+  -h, --help         show this help message and exit
+  --config CONFIG    configuration file
+  --datadir DATADIR  top-level data directory (default $DATA_DIR)
+  --input INPUT      input file name
+  --logfile LOGFILE  log file (default stdout)
+  --debug            set logging level to debug
+```
