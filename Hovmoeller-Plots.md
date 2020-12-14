@@ -15,12 +15,12 @@ setup in the default configuration.
 
 As all METplotpy plot types, the Hovmoeller class is a sub-class of MetPlot.
 ```python
-class Hovmoeller(MetPlot)
+class Hovmoeller(BasePlot)
     def __init__(self, parameters, time, lon, data)
     def create_figure(self)
     def lat_avg(self, data, lat_min, lat_max)
 ```
-The MetPlot super-class defines various
+The BasePlot super-class defines various
 utility methods for setting up the plot layout
 from default or user-defined configuration parameters. 
 These parameters, as well as data variables and ranges,
@@ -33,7 +33,7 @@ The Hovmoeller plot type has not yet been
 integrated or tested within METviewer.
 A separate task may be defined for this in a future METviewer release.
 
-All sub-classes of MetPlot define,
+All sub-classes of BasePlot define,
 in addition to an `__init__` method,
 a `create_figure` method.
 The `create_figure` method implemented
