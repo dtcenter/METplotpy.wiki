@@ -43,6 +43,8 @@ The data averaging is done by the helper method `Hovmoeller.lat_avg`,
 called upon object instantiation.
 There are several other minor helper methods involved in plot formatting. 
 
+## Config File
+
 The default config file is `plots/config/hovmoeller_defaults.yaml`.
 ```yaml
 plot_filename: erai_precip.png
@@ -97,4 +99,4 @@ A user-defined YAML configuration can be specified with `--config`.
 Any parameters defined there will clobber those in the default config file.
 The `--debug` flag will set the python logging level to DEBUG.
 
-
+## Sample Datasets
