@@ -99,4 +99,8 @@ A user-defined YAML configuration can be specified with `--config`.
 Any parameters defined there will clobber those in the default config file.
 The `--debug` flag will set the python logging level to DEBUG.
 
-## Sample Datasets
+## Sample Dataset
+The sample Hovmoeller plot can be generated
+from the default YAML config file
+`precip.erai.sfc.1p0.2x.2014-2016.nc`
+found in `METplotpy/METplotpy_Data/TropicalDiagnostics`.
