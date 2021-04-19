@@ -101,6 +101,6 @@ The `--debug` flag will set the python logging level to DEBUG.
 
 ## Sample Dataset
 The sample Hovmoeller plot can be generated
-from the default YAML config file
+from the default YAML config file and using the input file
 `precip.erai.sfc.1p0.2x.2014-2016.nc`
 found in `METplotpy/METplotpy_Data/TropicalDiagnostics`.
