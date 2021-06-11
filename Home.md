@@ -14,3 +14,6 @@
 
 ## Limitations of Plotly with respect to providing support for the Line plot specific functionalities
 * add 'show significant' - individual CI intervals can't have custom formatting
+
+## Limitations of Plotly with respect to providing support for the Box plot specific functionalities
+* can't set the box width
