@@ -17,3 +17,6 @@
 
 ## Limitations of Plotly with respect to providing support for the Box plot specific functionalities
 * can't set the box width
+
+## Limitations of Plotly with respect to providing support for the ECLV plot specific functionalities
+* Can't add a title for x2 axis because simple eclv plot would not print all x2 values (too many!). Instead, some of the values are set to '' which moves the x2 axis title above the plot title
