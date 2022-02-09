@@ -6,6 +6,12 @@
 
 * vertical (up-down) position of the plot title is automatically chosen to avoid labels and ticks on the topmost x-axis (i.e. user cannot specify the distance of the plot title from the topmost x-axis)
 
+### Limitations with Matplotlib implementation of Taylor diagram
+
+* cannot label the y-axis of the Taylor diagram.  This plot is generated with the  mpl_toolkits.axisartist.floating_axes.
+
+* for the Taylor diagram of positive correlation values, points that are close to zero or just below zero correlation (i.e. small negative values), the points are cut off (unlike the R-script implementation, where these points are visible). 
+
 ##  Limitations of Plotly with respect to providing support for customizing plots generated in METviewer, with underlying R-scripting of plots
 
 * Axis Margin Line parameters: mgp_title, mgp_labels, mgp_line
