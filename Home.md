@@ -10,7 +10,7 @@
 
 * cannot label the y-axis of the Taylor diagram.  This plot is generated with the  mpl_toolkits.axisartist.floating_axes.
 
-* for the Taylor diagram of positive correlation values, points that are close to zero or just below zero correlation (i.e. small negative values), the points are cut off (unlike the R-script implementation, where these points are visible). 
+* for the Taylor diagram of positive correlation values, points that are close to zero or just below zero correlation (i.e. small negative values) are cut off (unlike the R-script implementation, where these points are visible). 
 
 ##  Limitations of Plotly with respect to providing support for customizing plots generated in METviewer, with underlying R-scripting of plots
 
