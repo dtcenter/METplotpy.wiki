@@ -12,6 +12,12 @@
 
 * for the Taylor diagram of positive correlation values, points that are close to zero or just below zero correlation (i.e. small negative values) are cut off (unlike the R-script implementation, where these points are visible). 
 
+* cannot modify the location of the y-axis label tick values with respect to the y-axis
+
+* cannot modify the location of the x-axis label tick values with respect to the x-axis
+
+* cannot modify the x-axis label title position in the "full" Taylor diagram (i.e. when positive and negative correlation values are plotted).  The x-axis label "Standard Deviation" is centered on the x-axis of the positive correlation plot. 
+
 ##  Limitations of Plotly with respect to providing support for customizing plots generated in METviewer, with underlying R-scripting of plots
 
 * Axis Margin Line parameters: mgp_title, mgp_labels, mgp_line
