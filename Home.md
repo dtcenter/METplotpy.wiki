@@ -26,6 +26,7 @@
 
 ## Limitations of Plotly with respect to providing support for the Line plot specific functionalities
 * add 'show significant' - individual CI intervals can't have custom formatting
+* series line types: overplotted, stair steps, histogram-like are not supported
 
 ## Limitations of Plotly with respect to providing support for the Box plot specific functionalities
 * can't set the box width
